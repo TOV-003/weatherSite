@@ -1,0 +1,14 @@
+@import "tailwindcss";
+
+@font-face {
+    font-family: 'League Spartan';
+    src: url('LeagueSpartan-VariableFont_wght.ttf') format('ttf');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
+@theme {
+    --font-lg: "League Spartan", sans-serif;
+    --color-deep-brown: #613400;
+}
